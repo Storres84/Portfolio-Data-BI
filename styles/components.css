@@ -1,0 +1,266 @@
+/* ==========================================================
+   PORTFOLIO DATA & BI
+   Componentes visuales e interacciones
+   ========================================================== */
+
+
+/* ==========================================================
+   01. NAVEGACIÓN
+   ========================================================== */
+
+.encabezado__menu__link {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+
+    color: var(--color-accent);
+    text-decoration: none;
+
+    transition:
+        color var(--transition-fast) var(--transition-easing);
+}
+
+.encabezado__menu__link:hover {
+    color: var(--color-heading);
+}
+
+.encabezado__menu__link--active,
+.encabezado__menu__link[aria-current="page"] {
+    color: var(--color-heading);
+    border-bottom: var(--border-width-strong) solid var(--color-accent);
+}
+
+
+/* ==========================================================
+   02. PRESENTACIÓN Y TEXTOS
+   ========================================================== */
+
+.titulo-destaque {
+    color: var(--color-accent);
+}
+
+.presentacion__contenido__titulo {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-bold);
+    font-size: clamp(2rem, 4vw, var(--font-size-h1));
+    line-height: var(--line-height-tight);
+    color: var(--color-heading);
+}
+
+.presentacion__contenido__texto {
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    line-height: var(--line-height-relaxed);
+    color: var(--color-text);
+    text-align: justify;
+    overflow-wrap: break-word;
+}
+
+/* Compatibilidad con la nomenclatura anterior */
+
+.presentacion__enlaces__subtitulo,
+.Presentacion__enlaces__subtitulo {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-heading);
+}
+
+
+/* ==========================================================
+   03. BOTONES REUTILIZABLES
+   ========================================================== */
+
+.btn,
+.presentacion__enlaces__link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+
+    min-height: var(--button-min-height);
+    padding: var(--space-3) var(--space-5);
+
+    border: var(--border-width-strong) solid var(--color-accent);
+
+    border-radius: var(--radius-md);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition-normal) var(--transition-easing),
+        color var(--transition-normal) var(--transition-easing),
+        border-color var(--transition-normal) var(--transition-easing),
+        box-shadow var(--transition-normal) var(--transition-easing);
+}
+
+
+/* Botón principal */
+
+.btn--primary {
+    background-color: var(--button-primary-bg);
+    color: var(--button-primary-text);
+}
+
+.btn--primary:hover {
+    background-color: var(--button-primary-hover-bg);
+    color: var(--button-primary-hover-text);
+}
+
+
+/* Botón secundario */
+
+.btn--secondary,
+.presentacion__enlaces__link {
+    background-color: var(--button-secondary-bg);
+    color: var(--button-secondary-text);
+}
+
+.btn--secondary:hover,
+.presentacion__enlaces__link:hover {
+    background-color: var(--button-secondary-hover-bg);
+    color: var(--button-secondary-hover-text);
+}
+
+
+/* Enlaces de redes sociales */
+
+.presentacion__enlaces__link {
+    width: 100%;
+    max-width: 320px;
+}
+
+
+/* Iconos asociados a botones */
+
+.btn i,
+.presentacion__enlaces__link i {
+    font-size: var(--font-size-h3);
+    color: inherit;
+}
+
+
+/* Estado activo */
+
+.btn:active,
+.presentacion__enlaces__link:active {
+    background-color: var(--color-secondary);
+    color: var(--color-heading);
+}
+
+
+/* Estado deshabilitado */
+
+.btn:disabled,
+.btn:disabled:hover,
+.btn:disabled:active {
+    background-color: var(--color-surface);
+    color: var(--color-disabled);
+    border-color: var(--color-border-disabled);
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+
+/* ==========================================================
+   04. FOTOGRAFÍA PRINCIPAL
+   ========================================================== */
+
+.presentacion__imagen {
+    padding: var(--space-3);
+
+    border: var(--border-width-strong) solid var(--color-accent);
+
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--glow-soft);
+
+    transition:
+        box-shadow var(--transition-normal) var(--transition-easing);
+}
+
+.presentacion__imagen:hover {
+    box-shadow: var(--glow-strong);
+}
+
+
+/* ==========================================================
+   05. TARJETAS REUTILIZABLES
+   ========================================================== */
+
+.card {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    padding: var(--space-5);
+
+    border: var(--border-width) solid var(--color-border);
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-sm);
+
+    transition:
+        border-color var(--transition-normal) var(--transition-easing),
+        box-shadow var(--transition-normal) var(--transition-easing);
+}
+
+.card:hover {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-md);
+}
+
+.card__title {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-heading);
+}
+
+.card__description {
+    font-size: var(--font-size-base);
+    color: var(--color-text);
+    line-height: var(--line-height-relaxed);
+}
+
+
+/* ==========================================================
+   06. INDICADORES KPI
+   ========================================================== */
+
+.kpi__value {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-bold);
+    font-variant-numeric: tabular-nums;
+    color: var(--color-accent);
+}
+
+.kpi__label {
+    font-family: var(--font-body);
+    font-size: var(--font-size-sm);
+    color: var(--color-text);
+}
+
+
+/* ==========================================================
+   07. PIE DE PÁGINA
+   ========================================================== */
+
+.footer {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+
+    border-top: var(--border-width) solid var(--color-border);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-regular);
+}

@@ -1,0 +1,123 @@
+/* ==========================================================
+   PORTFOLIO DATA & BI
+   Estilos base y normalización
+   ========================================================== */
+
+/* Modelo de caja global */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Documento */
+
+html {
+    font-size: 100%;
+}
+
+/* Cuerpo del documento */
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-normal);
+}
+
+/* Encabezados */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    color: var(--color-heading);
+    line-height: var(--line-height-tight);
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, var(--font-size-h1));
+    font-weight: var(--font-weight-bold);
+}
+
+h2 {
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-semibold);
+}
+
+h3 {
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-medium);
+}
+
+h4 {
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Párrafos */
+
+p {
+    line-height: var(--line-height-relaxed);
+}
+
+/* Imágenes */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Enlaces */
+
+a {
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+/* Controles de formulario */
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* Accesibilidad: navegación por teclado */
+
+:focus-visible {
+    outline: var(--border-width-strong) solid var(--color-focus);
+    outline-offset: var(--space-1);
+}
+
+/* Selección de texto */
+
+::selection {
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+}
+
+/* Accesibilidad: movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

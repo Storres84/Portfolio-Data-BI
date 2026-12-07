@@ -1,0 +1,226 @@
+/* ==========================================================
+   PORTFOLIO DATA & BI
+   Diseño responsive
+   Estrategia: Desktop First
+   ========================================================== */
+
+
+/* ==========================================================
+   01. PORTÁTILES Y PANTALLAS MEDIANAS
+   ========================================================== */
+
+@media (max-width: 1199px) {
+
+    .container,
+    .header,
+    .presentacion {
+        padding-inline: var(--gutter-tablet);
+    }
+
+    .presentacion {
+        gap: var(--space-6);
+    }
+
+    .encabezado__menu {
+        gap: var(--space-5);
+    }
+
+}
+
+
+/* ==========================================================
+   02. TABLETS
+   ========================================================== */
+
+@media (max-width: 991px) {
+
+    .header {
+        justify-content: center;
+    }
+
+    .encabezado__menu {
+        justify-content: center;
+    }
+
+    .presentacion {
+        flex-direction: column-reverse;
+        padding-block: var(--space-7);
+        gap: var(--space-7);
+    }
+
+    .presentacion__contenido {
+        width: 100%;
+        flex: initial;
+    }
+
+    .presentacion__imagen {
+        width: 50%;
+        max-width: 320px;
+    }
+
+    .section {
+        padding-block: var(--space-8);
+    }
+
+}
+
+
+/* ==========================================================
+   03. DISPOSITIVOS MÓVILES
+   ========================================================== */
+
+@media (max-width: 767px) {
+
+    .container,
+    .header,
+    .presentacion {
+        padding-inline: var(--gutter-mobile);
+    }
+
+    .header {
+        padding-block: var(--space-4);
+    }
+
+    .encabezado__menu {
+        gap: var(--space-4);
+    }
+
+    .encabezado__menu__link {
+        font-size: var(--font-size-sm);
+    }
+
+    .presentacion {
+        padding-block: var(--space-6);
+        gap: var(--space-6);
+    }
+
+    .presentacion--documental {
+        flex-direction: column;
+    }
+
+    .presentacion__contenido {
+        gap: var(--space-5);
+    }
+
+    .presentacion__contenido__titulo {
+        font-size: clamp(1.75rem, 6vw, 2.25rem);
+    }
+
+    .presentacion__contenido__texto {
+        text-align: justify;
+    }
+
+    .presentacion__imagen {
+        width: 70%;
+        max-width: 280px;
+        padding: var(--space-2);
+    }
+
+    .presentacion__enlaces {
+        gap: var(--space-4);
+    }
+
+    .presentacion__enlaces__link {
+        width: 100%;
+    }
+
+    .section {
+        padding-block: var(--space-7);
+    }
+
+    .card {
+        padding: var(--space-4);
+    }
+
+    h2 {
+        font-size: var(--font-size-h3);
+    }
+
+    h3 {
+        font-size: var(--font-size-h4);
+    }
+
+    .footer {
+        padding: var(--space-4);
+    }
+
+}
+
+
+/* ==========================================================
+   04. DISPOSITIVOS MÓVILES PEQUEÑOS
+   ========================================================== */
+
+@media (max-width: 479px) {
+
+    .encabezado__menu {
+        gap: var(--space-3);
+    }
+
+    .presentacion__contenido__titulo {
+        font-size: 1.75rem;
+    }
+
+    .presentacion__imagen {
+        width: 80%;
+        max-width: 240px;
+    }
+
+    .presentacion__enlaces__subtitulo,
+    .Presentacion__enlaces__subtitulo {
+        font-size: var(--font-size-h4);
+        text-align: center;
+    }
+
+    .presentacion__enlaces__link {
+        max-width: none;
+    }
+
+    .section {
+        padding-block: var(--space-6);
+    }
+
+}
+
+
+/* ==========================================================
+   05. DISPOSITIVOS SIN HOVER
+   ========================================================== */
+
+@media (hover: none) {
+
+    .presentacion__imagen:hover {
+        box-shadow: var(--glow-soft);
+    }
+
+    .card:hover {
+        border-color: var(--color-border);
+        box-shadow: var(--shadow-sm);
+    }
+
+    .btn--primary:hover {
+        background-color: var(--button-primary-bg);
+        color: var(--button-primary-text);
+    }
+
+    .btn--secondary:hover,
+    .presentacion__enlaces__link:hover {
+        background-color: var(--button-secondary-bg);
+        color: var(--button-secondary-text);
+    }
+
+    .btn:active,
+    .presentacion__enlaces__link:active {
+        background-color: var(--color-secondary);
+        color: var(--color-heading);
+    }
+
+    .btn:disabled,
+    .btn:disabled:hover,
+    .btn:disabled:active {
+        background-color: var(--color-surface);
+        color: var(--color-disabled);
+        border-color: var(--color-border-disabled);
+    }
+
+}
